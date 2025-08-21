@@ -1,0 +1,6 @@
+--- Favorite Linux Commands ---
+1. ls   - List all files and directories
+2. pwd  - Show the current working directory
+3. cat  - Display contents of a file
+4. nano - Edit a file in the nano text editor
+5. zip  - Compress files into a .zip archive

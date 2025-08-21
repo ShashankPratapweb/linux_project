@@ -1,0 +1,6 @@
+--- Command Logbook ---
+$ ls
+$ mkdir linux_project
+$ cd linux_project
+$ touch profile.txt
+$ echo "Hello Linux" >> profile.txt

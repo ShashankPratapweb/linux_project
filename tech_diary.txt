@@ -1,0 +1,18 @@
+Name: Shashank Pratap
+Roll No: UU242010168
+
+--- Favorite Linux Commands ---
+1. ls   - List all files and directories
+2. pwd  - Show the current working directory
+3. cat  - Display contents of a file
+4. nano - Edit a file in the nano text editor
+5. zip  - Compress files into a .zip archive
+
+--- Command Logbook ---
+$ ls
+$ mkdir linux_project
+$ cd linux_project
+$ touch profile.txt
+$ echo "Hello Linux" >> profile.txt
+
+Quote: "Keep learning, keep growing!" 🚀
